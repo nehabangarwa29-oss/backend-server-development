@@ -1,0 +1,10 @@
+GET http://localhost:5000/api/health
+
+###
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@grandstay.com",
+  "password": "Admin@123"
+}
